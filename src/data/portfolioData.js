@@ -84,22 +84,100 @@ export const portfolioData = {
   },
   "experience": [
     {
-      "company": "TAREC (Tarfaya Ennery Company)",
-      "location": "Casablanca",
-      "position": "Stagiaire Développeur Full Stack Python / Next.js",
-      "duration": "Août 2024 – Aujourd'hui",
-      "methodology": "Agile (Scrum)",
-      "context": "Intégré à une équipe technique dynamique, j'ai contribué à deux projets majeurs, la modernisation des processus métiers en interne, puis la conception de solutions performantes et maintenables pour la logistique portuaire, en garantissant la qualité du code tout au long du développement.",
+      "company": "MNH TECHNOLOGY",
+      "location": "Technopark, Casablanca",
+      "position": "Développeur Full Stack",
+      "duration": "Sept. 2026 – Aujourd’hui",
+      "methodology": "",
+      "context": "Conception et développement d’une application web Full Stack avec Next.js 16 et NestJS, incluant un design system inspiré du patrimoine marocain, la gestion des rôles et un tableau de bord vendeur.",
       "mainResponsibilities": [
-        "Authentifier les utilisateurs et gérer les sessions",
-        "Collaborer avec l'équipe pour analyser les besoins et mettre en œuvre des solutions",
-        "Offrir un dashboard avec KPI, vue temps réel des actifs et carte géospatiale",
-        "Intégrer/ingérer des données via API REST (assets, uploads) et préparer la diffusion temps réel (WebSocket)",
-        "Développer et maintenir des API RESTful et des services web",
-        "Fournir une UI moderne, accessible, responsive avec animations",
-        "Maintenir et améliorer les applications existantes grâce à une maintenance corrective et évolutive",
-        "Rédiger et mettre à jour la documentation technique et les procédures d'exploitation",
-        "Optimiser l'application pour une performance et une scalabilité maximale"
+        "Conception et développement d’une application web Full Stack avec Next.js 16 et NestJS, comprenant des API REST.",
+        "Modélisation de la base PostgreSQL avec Prisma ORM : utilisateurs, produits, commandes et paiements.",
+        "Authentification JWT avec gestion des rôles et des autorisations (Client, Vendeur, Administrateur).",
+        "Refonte de l’interface et création d’un design system avec Tailwind CSS, inspiré du patrimoine marocain.",
+        "Environnement Docker (PostgreSQL, Redis, MinIO) et proxy API pour les échanges entre frontend et backend.",
+        "Interfaces d’administration et tableau de bord vendeur avec suivi des ventes et gestion des commandes."
+      ],
+      "technicalEnvironment": [
+        "Next.js 16",
+        "NestJS",
+        "TypeScript",
+        "PostgreSQL",
+        "Prisma",
+        "JWT",
+        "Tailwind CSS",
+        "Docker",
+        "Redis",
+        "MinIO",
+        "Git"
+      ]
+    },
+    {
+      "company": "TASK PARTNERS",
+      "location": "Casablanca",
+      "position": "Développeur Full Stack",
+      "duration": "Juin 2026 – Sept. 2026",
+      "methodology": "",
+      "context": "Projet : application web de réservation d’avions privés et contribution à des projets de digitalisation pour des PME.",
+      "mainResponsibilities": [
+        "Participation à la conception et au développement d’une plateforme web de réservation d’avions privés.",
+        "Fonctionnalités Full Stack : interfaces utilisateur, API REST et gestion des données avec PostgreSQL.",
+        "Authentification sécurisée JWT (Access et Refresh Token), gestion des rôles et chiffrement BCrypt via Spring Security.",
+        "Analyse des besoins métier et contribution à des projets de digitalisation pour des PME.",
+        "Tests, documentation technique et maintenance évolutive des applications."
+      ],
+      "technicalEnvironment": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "PostgreSQL",
+        "API REST",
+        "Git"
+      ]
+    },
+    {
+      "company": "ALTIV",
+      "location": "",
+      "position": "Projet Full Stack",
+      "duration": "Janv. 2026 – Avr. 2026",
+      "methodology": "",
+      "context": "Application web de gestion de portefeuille financier intégrant l’API Powens Open Banking, un moteur de calcul avec Redis et un tableau de bord analytique en React et TypeScript.",
+      "mainResponsibilities": [
+        "API REST sécurisée avec Spring Boot, Spring Security et JWT (Access / Refresh Token), gestion des rôles et chiffrement BCrypt.",
+        "Intégration de l’API Powens Open Banking pour connecter des comptes d’investissement (Assurance Vie, PER, PEA).",
+        "Moteur de calcul de portefeuille avec Redis : performances, scoring de risque et snapshots journaliers via tâches planifiées.",
+        "Tableau de bord analytique en React et TypeScript : graphiques interactifs, alertes, Zustand et TanStack Query."
+      ],
+      "technicalEnvironment": [
+        "Java 21",
+        "Spring Boot",
+        "Spring Security",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis",
+        "Powens API",
+        "Recharts",
+        "Zustand",
+        "TanStack Query"
+      ]
+    },
+    {
+      "company": "TAREC (Tarfaya Energy Company)",
+      "location": "Casablanca",
+      "position": "Stagiaire Développeur Full Stack",
+      "duration": "Juin 2025 – Janv. 2026",
+      "methodology": "Agile (Scrum)",
+      "context": "Projet : FirmaBoard, plateforme centralisée de gestion et de suivi des installations éoliennes en environnement Agile Scrum.",
+      "mainResponsibilities": [
+        "Plateforme centralisée de supervision des installations éoliennes, en environnement Agile Scrum.",
+        "Tableau de bord avec indicateurs KPI, visualisation des actifs et cartographie géospatiale.",
+        "Développement et maintenance d’API REST pour l’ingestion et la gestion des données des installations.",
+        "Gestion des sessions et préparation de la diffusion des données en temps réel via WebSocket.",
+        "Optimisation des performances, maintenance évolutive et documentation technique."
       ],
       "technicalEnvironment": [
         "Python",
@@ -108,49 +186,40 @@ export const portfolioData = {
         "TypeScript",
         "Tailwind CSS",
         "PostgreSQL",
-        "Git",
+        "WebSocket",
         "Docker",
-        "VS Code",
+        "Git",
         "DBeaver",
-        "JUnit",
-        "Warp"
+        "OPC Server"
       ]
     },
     {
       "company": "INNOV DS",
       "location": "Fès",
       "position": "Stagiaire Développeur Full Stack Java / Next.js",
-      "duration": "Février 2024 – Décembre 2024",
+      "duration": "Févr. 2024 – Déc. 2024",
       "methodology": "Agile (Scrum)",
-      "context": "Intégré à une équipe technique dynamique, j'ai contribué à deux projets majeurs, la modernisation des processus métiers en interne, puis la conception de solutions performantes et maintenables pour la logistique portuaire, en garantissant la qualité du code tout au long du développement.",
+      "context": "Projets : FRIMAKE (microservices) et RBN Somalev (manutention portuaire, Tanger Med). Participation à l’analyse des besoins fonctionnels, à la conception technique et au développement d’architectures microservices.",
       "mainResponsibilities": [
-        "Analyse fonctionnelle et validation de cahiers des charges",
-        "Conception technique et élaboration d'une documentation fonctionnelle détaillée",
-        "Développement d'API RESTful avec Spring Boot, PostgreSQL et JPA/Hibernate",
-        "Mise en place de modules clés tels que 'Contact MS' ou 'Suivi des notes'",
-        "Dockerisation des microservices pour faciliter le déploiement et la scalabilité",
-        "Écriture de tests unitaires et d'intégration pour garantir la fiabilité des livrables",
-        "Collaboration étroite avec les développeurs pour l'intégration continue des modules",
-        "Contribution à la validation, la documentation technique et le support fonctionnel"
+        "Analyse des besoins fonctionnels, participation à la conception technique et rédaction de la documentation.",
+        "API REST avec Spring Boot, PostgreSQL et JPA/Hibernate (modules de gestion des contacts et de suivi des notes).",
+        "Participation à la conception et à l’intégration d’une architecture basée sur les microservices.",
+        "Dockerisation des services, tests unitaires et d’intégration, validation des échanges interservices.",
+        "Collaboration en équipe Agile Scrum pour l’intégration, la validation et la maintenance des fonctionnalités."
       ],
       "technicalEnvironment": [
         "Java 21",
         "Spring Boot",
         "Microservices",
+        "JPA/Hibernate",
         "Next.js",
         "TypeScript",
         "Tailwind CSS",
-        "Hibernate",
-        "JPA",
-        "Liquibase",
         "PostgreSQL",
-        "Git",
+        "Liquibase",
         "Docker",
-        "Azure DevOps",
-        "IntelliJ IDEA",
-        "VS Code",
-        "DBeaver",
-        "JUnit"
+        "JUnit",
+        "Azure DevOps"
       ]
     }
   ],

@@ -1,44 +1,24 @@
-"use client";
-import React from 'react';
 import { useTheme } from '../contexts/ThemeContext';
 
-const ThemeToggle = () => {
+function ThemeToggle() {
   const { theme, toggleTheme } = useTheme();
+  const nextTheme = theme === 'dark' ? 'light' : 'dark';
 
   return (
     <button
+      className="theme-toggle"
+      type="button"
       onClick={toggleTheme}
-      className="relative w-10 h-10 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-300 flex items-center justify-center overflow-hidden group"
-      aria-label="Toggle theme"
+      aria-label={`Switch to ${nextTheme} theme`}
+      title={`Switch to ${nextTheme} theme`}
     >
-      {/* Sun icon */}
-      <svg
-        className={`w-5 h-5 absolute transition-all duration-500 ${theme === 'dark'
-            ? 'rotate-0 scale-100 opacity-100 text-yellow-400'
-            : 'rotate-90 scale-0 opacity-0'
-          }`}
-        fill="currentColor"
-        viewBox="0 0 20 20"
-      >
-        <path fillRule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clipRule="evenodd" />
-      </svg>
-
-      {/* Moon icon */}
-      <svg
-        className={`w-5 h-5 absolute transition-all duration-500 ${theme === 'light'
-            ? 'rotate-0 scale-100 opacity-100 text-indigo-500'
-            : '-rotate-90 scale-0 opacity-0'
-          }`}
-        fill="currentColor"
-        viewBox="0 0 20 20"
-      >
-        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
-      </svg>
-
-      {/* Hover glow effect */}
-      <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-yellow-400/0 to-orange-400/0 group-hover:from-yellow-400/10 group-hover:to-orange-400/10 dark:group-hover:from-blue-400/10 dark:group-hover:to-purple-400/10 transition-all duration-300" />
+      {theme === 'dark' ? (
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" /></svg>
+      ) : (
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.1 15.2A8.5 8.5 0 0 1 8.8 3.9 8.5 8.5 0 1 0 20.1 15.2Z" /></svg>
+      )}
     </button>
   );
-};
+}
 
 export default ThemeToggle;

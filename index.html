@@ -5,12 +5,18 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Az-Eddine Zahir Elouadghiri, full stack developer focused on Java, Spring and Next.js." />
+  <meta name="theme-color" content="#f1efe8" />
   <title>AZ.EDDINE ZAHIR ELOUADGHIRI - Full Stack Developer Portfolio</title>
   <!-- Theme Toggle Script -->
   <script>
   (function () {
-    const theme = localStorage.getItem('theme');
-    if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    try {
+      const theme = localStorage.getItem('theme');
+      if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    } catch {
       document.documentElement.classList.add('dark');
     }
   })();
